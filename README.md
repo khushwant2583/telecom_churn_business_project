@@ -95,15 +95,3 @@ src/
 artifacts/       # generated model, metrics and scored customers
 data/            # add dataset here
 ```
-
-## Resume bullet template
-
-- Built an explainable telecom churn model to identify at-risk customers and
-  prioritise retention opportunities using customer-level churn probabilities.
-- Used SHAP to identify key churn drivers and translated model outputs into
-  targeted retention segments.
-- Estimated potential revenue retention and campaign net value under explicit
-  intervention assumptions; evaluated model performance using ROC-AUC, PR-AUC
-  and recall.
-
-Replace this wording with actual measured metrics after running the real dataset.
