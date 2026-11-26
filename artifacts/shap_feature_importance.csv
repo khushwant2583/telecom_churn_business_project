@@ -1,0 +1,46 @@
+feature,mean_abs_shap
+num__tenure,0.17353489218110044
+num__MonthlyCharges,0.07211380523869988
+num__TotalCharges,0.06358938711072246
+cat__Contract_Month-to-month,0.056486851728494235
+cat__InternetService_Fiber optic,0.053413190304066306
+cat__InternetService_DSL,0.04140338005539422
+cat__Contract_Two year,0.035349049103661045
+cat__StreamingMovies_Yes,0.017985396690136483
+cat__MultipleLines_No,0.017829663133124053
+cat__StreamingTV_Yes,0.017608306411085548
+cat__PaymentMethod_Electronic check,0.016296253989372324
+cat__OnlineSecurity_No,0.016003214533424584
+cat__PaperlessBilling_No,0.015462660800164037
+cat__TechSupport_No,0.014272007636095875
+cat__StreamingTV_No,0.013506512758762227
+cat__OnlineSecurity_No internet service,0.01338005993666978
+cat__StreamingTV_No internet service,0.013351163967880228
+cat__DeviceProtection_No internet service,0.013275929607631333
+cat__StreamingMovies_No internet service,0.013252483317516672
+cat__OnlineBackup_No internet service,0.013240515181511934
+cat__InternetService_No,0.01321554418016755
+cat__TechSupport_No internet service,0.013211979453767975
+cat__Dependents_Yes,0.012706846426508355
+cat__StreamingMovies_No,0.012698259976934157
+num__SeniorCitizen,0.010614924623746679
+cat__PaymentMethod_Bank transfer (automatic),0.009145998003916356
+cat__MultipleLines_Yes,0.00902215784496789
+cat__Partner_Yes,0.008500961154024968
+cat__gender_Male,0.007483524944426523
+cat__OnlineSecurity_Yes,0.007441757820175147
+cat__PaymentMethod_Mailed check,0.0072528333822885595
+cat__gender_Female,0.006560071462621379
+cat__OnlineBackup_No,0.006155001133014275
+cat__TechSupport_Yes,0.006019241542040299
+cat__Contract_One year,0.006013408187010407
+cat__Partner_No,0.005412547141317819
+cat__DeviceProtection_Yes,0.005398278781288332
+cat__PaymentMethod_Credit card (automatic),0.005355423233027849
+cat__PhoneService_Yes,0.003301651556205543
+cat__PaperlessBilling_Yes,0.0024202738194924055
+cat__MultipleLines_No phone service,0.0020610443943987955
+cat__PhoneService_No,0.0020541917624674597
+cat__Dependents_No,0.0012820257748311131
+cat__DeviceProtection_No,0.0008740552979161718
+cat__OnlineBackup_Yes,0.0005043772236055318
