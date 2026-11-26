@@ -2,7 +2,7 @@
 
 An end-to-end applied ML project that turns churn predictions into an explainable,
 prioritised customer-retention plan.
-
+view the project at : https://telecomchurnbusinessproject-gsfc45bmh5cusavvntg8dn.streamlit.app/
 ## Business question
 
 Which customers are most likely to leave, why are they at risk, and which customers
